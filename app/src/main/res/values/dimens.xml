@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="panel_pad">12dp</dimen>
+    <dimen name="gap">8dp</dimen>
+    <dimen name="touch">72dp</dimen>
+    <dimen name="clock">56sp</dimen>
+    <dimen name="speed">64sp</dimen>
+</resources>

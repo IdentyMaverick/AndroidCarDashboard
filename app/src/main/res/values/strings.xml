@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Car Dashboard</string>
+    <string name="speed_unit">km/h</string>
+    <string name="waiting_gps">Waiting for GPS</string>
+    <string name="location_needed">Location permission needed</string>
+    <string name="navigate">Navigate</string>
+    <string name="music_idle">Nothing playing</string>
+    <string name="music_enable_info">Show track info</string>
+    <string name="weather_waiting">Weather needs a location fix</string>
+    <string name="weather_offline">Weather unavailable offline</string>
+    <string name="prev">Prev</string>
+    <string name="play_pause">Play</string>
+    <string name="next">Next</string>
+    <string name="gps_fix">GPS</string>
+    <string name="network_fix">Network location</string>
+</resources>

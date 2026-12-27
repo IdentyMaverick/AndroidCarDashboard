@@ -1,0 +1,9 @@
+Open this folder in Android Studio:
+1. File > Open
+2. Select the CarDashboard folder (the one that contains settings.gradle.kts)
+3. Let Gradle sync. Android Studio will write local.properties with your SDK path.
+4. Use a landscape tablet emulator or your real tablet.
+5. Run the app. Grant location permission when asked.
+
+Debug APK is also included at:
+app/build/outputs/apk/debug/app-debug.apk
