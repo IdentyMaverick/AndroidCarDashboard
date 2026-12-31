@@ -1,4 +1,4 @@
-# Car Dashboard (tablet)
+# DriveOS (tablet & phone)
 
 Standalone landscape dashboard for an older Android tablet. No phone connection and no Google Play Services.
 
